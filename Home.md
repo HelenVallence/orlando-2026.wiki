@@ -22,7 +22,7 @@ This wiki explains how to maintain the **Orlando 2026** GitHub Pages / PWA witho
 - 25 Oct — Costume shopping + easy I-Drive day
 - 26 Oct — Animal Kingdom
 - 27 Oct — EPCOT
-- 28 Oct — Easy day / pool / Disney Springs
+- 28 Oct — Easy day / pool / Disney Springs / Cirque De Soleil
 - 29 Oct — Mickey's Not-So-Scary Halloween Party
 - 30 Oct — Magic Kingdom
 - 31 Oct — Old Town Kissimmee Halloween
